@@ -14,4 +14,4 @@
 - **[Claude Read Aloud](https://github.com/Noface369/claude-read-aloud)**: Claude Code hooks that read Claude's
   replies out loud with the Mac's built-in voice, in English or Spanish. Python. Open source.
 
-[Portfolio](https://manuel-hernandez.pages.dev)
+[Portfolio](https://manuel-hernandez.pages.dev) · [LinkedIn](https://www.linkedin.com/in/manuel-hernandez-a594b4374/)
