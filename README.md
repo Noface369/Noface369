@@ -4,8 +4,8 @@
   works. It reads vendor bills (PDF, photo, email, QuickBooks Online), a person approves each one, and every line
   posts to the right job's budget against actual cost. TypeScript, Next.js, Supabase Postgres, Claude API.
   [Case study](https://manuel-hernandez.pages.dev/buildmetrx) (the code is private).
-- **Mac Printing**: a native Mac app for copier dealers' client offices. It makes copiers bill Mac users page by page
-  (color or black and white) instead of all color, and makes the Mac a real scan-to-folder destination. Swift, CUPS,
+- **Mac Printing**: a native Mac app for copier dealers' client offices. Built so copiers bill Mac users page by page
+  (color or black and white) instead of all color, and so the Mac becomes a real scan-to-folder destination. Swift, CUPS,
   IPP, SNMP. [Case study](https://manuel-hernandez.pages.dev/mac-printing/) (the code is private).
 - **Phone agents and workflow automation** for small businesses: 24 phone agents on Retell AI and 47 n8n workflows
   for a dental office, a law firm, a salon and a real estate team. Client work, so the code stays private.
